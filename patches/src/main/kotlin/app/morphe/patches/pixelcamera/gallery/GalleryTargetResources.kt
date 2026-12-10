@@ -18,7 +18,10 @@ val galleryTargetResources = resourcePatch(
         Compatibility(
             packageName = "com.google.android.GoogleCamera",
             name = "Pixel Camera",
-            targets = listOf(AppTarget("11.1.040.982810059.19", 69703284, false, 37))
+            targets = listOf(
+                AppTarget("11.1.040.982810059.19", 69703284, false, 37),
+                AppTarget("11.3.038.1025013078.20", 69858628, false, 37)
+            )
         )
     )
     dependsOn(galleryTargetPatch)
