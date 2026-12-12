@@ -1,3 +1,3 @@
 package app.morphe.patches.pixelcamera.gallery
 
-val patches = listOf(galleryTargetResources)
+val patches = listOf(galleryTargetResources, galleryTargetResources113)

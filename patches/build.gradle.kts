@@ -1,5 +1,5 @@
 group = "app.morphe.patches.pixelcamera.gallery"
-version = "0.1.7-dev.1"
+version = "0.1.7-dev.2"
 
 patches {
     about {
@@ -18,6 +18,7 @@ val patchListGeneratorClasspath = configurations.create("patchListGeneratorClass
 dependencies {
     compileOnly(libs.gson)
     compileOnly(libs.morphe.patcher)
+    compileOnly(libs.arsclib)
     compileOnly(libs.smali)
     patchListGeneratorClasspath(libs.gson)
 }
