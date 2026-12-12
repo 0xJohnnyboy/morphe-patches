@@ -1,5 +1,5 @@
 group = "app.morphe.patches.pixelcamera.gallery"
-version = "0.1.7-dev.2"
+version = "0.1.7-dev.3"
 
 patches {
     about {
